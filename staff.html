@@ -25,7 +25,7 @@
 <script src="app.js"></script>
 <script>
 /* ===== STAFF CONFIG ===== */
-const WEBHOOK="https://discord.com/api/webhooks/1584140758913523762/PilYnmDbXpb7vSU0GKSBG0I_3qu3h4WY4y4Q33UkCPAJj221EPjdEQU6F0guCc5NA3FZ";   // Discord webhook URL yahan paste karo
+const WEBHOOK="https://discord.com/api/webhooks/1584148909918519376/rqC3kw5c8rsA7waklEZasNb8sSfdMZ41e0vb8B9BDIx57xj-f-rxGhOBqLivQwUD6qql";
 const ROLES=[["Helper","","🛟"],["Moderator","","🛡️"],["Admin","","⚙️"],["Co-Owner",600,"👑"],["CEO",500,"💼"],["Co-Founder",500,"🚀"]];
 /* ======================== */
 $('rg').innerHTML=ROLES.map(r=>`<div class="glass hov role" data-r="${r[0]}"><i>${r[2]}</i><div><h3>${r[0]}</h3>${r[1]?`<div class="pr">₹${r[1]} <small>/ month</small></div>`:'<small>Team role</small>'}</div></div>`).join('');
